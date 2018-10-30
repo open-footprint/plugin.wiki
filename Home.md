@@ -6,5 +6,5 @@ Welcome to the open-footprint wiki!
 
 ***
 
-* [Week 3 - Similar Projects Privacy Badger](https://github.com/johnantoni/open-footprint/wiki/Week-3---Similar-Projects---Privacy-Badger)
+* [Week 3 - Similar Projects - Privacy Badger](https://github.com/johnantoni/open-footprint/wiki/Week-3---Similar-Projects---Privacy-Badger)
 * [Week 3 - Similar Projects - HabitLab](https://github.com/johnantoni/open-footprint/wiki/Week-3---Similar-Projects---HabitLab)
