@@ -10,6 +10,7 @@ Welcome to the open-footprint wiki!
 ***
 
 * [Development Tools](https://github.com/johnantoni/open-footprint/wiki/Development-Tools)
+* [Development Notes](https://github.com/johnantoni/open-footprint/wiki/Development-Notes)
 
 ***
 
